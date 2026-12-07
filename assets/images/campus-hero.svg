@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Architectural illustration of the University of Kamalia main campus with sandstone and brick academic buildings, clock tower, courtyard lawns, and shaded walkways at golden hour">
+  <defs>
+    <linearGradient id="heroSky" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#0b182f"/>
+      <stop offset="45%" stop-color="#1c3663"/>
+      <stop offset="82%" stop-color="#476693"/>
+      <stop offset="100%" stop-color="#d8b572"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="78%" cy="28%" r="36%">
+      <stop offset="0%" stop-color="#fff4d6" stop-opacity="0.95"/>
+      <stop offset="30%" stop-color="#f2cd7a" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#f2cd7a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="facadeMain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6efe2"/>
+      <stop offset="100%" stop-color="#dfd3be"/>
+    </linearGradient>
+    <linearGradient id="facadeSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8decb"/>
+      <stop offset="100%" stop-color="#cfc1a8"/>
+    </linearGradient>
+    <linearGradient id="lawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#284c3c"/>
+      <stop offset="100%" stop-color="#173026"/>
+    </linearGradient>
+    <linearGradient id="walkway" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d6cab4"/>
+      <stop offset="100%" stop-color="#b5a68c"/>
+    </linearGradient>
+    <linearGradient id="roofGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#223c69"/>
+      <stop offset="100%" stop-color="#142646"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky & golden-hour glow -->
+  <rect width="1600" height="900" fill="url(#heroSky)"/>
+  <rect width="1600" height="900" fill="url(#sunGlow)"/>
+
+  <!-- Distant clouds & horizon mist -->
+  <g fill="#f5e6c8" opacity="0.14">
+    <ellipse cx="420" cy="240" rx="220" ry="28"/>
+    <ellipse cx="1150" cy="210" rx="260" ry="32"/>
+    <ellipse cx="920" cy="310" rx="180" ry="20"/>
+  </g>
+  <path d="M0 595 Q320 555 680 585 T1600 570 L1600 660 L0 660 Z" fill="#1b3052" opacity="0.55"/>
+
+  <!-- Grounds & lawns -->
+  <rect y="640" width="1600" height="260" fill="url(#lawn)"/>
+  <path d="M0 645 Q400 630 800 642 T1600 636 L1600 668 L0 668 Z" fill="#2d5744" opacity="0.6"/>
+
+  <!-- Left Wing -->
+  <g>
+    <rect x="170" y="478" width="370" height="172" fill="url(#facadeSide)"/>
+    <rect x="160" y="466" width="390" height="14" fill="#c9a24a"/>
+    <polygon points="150,466 355,408 560,466" fill="url(#roofGrad)"/>
+    <!-- Windows left wing -->
+    <g fill="#162b4d">
+      <rect x="200" y="502" width="38" height="58" rx="19" ry="19"/>
+      <rect x="262" y="502" width="38" height="58" rx="19" ry="19"/>
+      <rect x="324" y="502" width="38" height="58" rx="19" ry="19"/>
+      <rect x="386" y="502" width="38" height="58" rx="19" ry="19"/>
+      <rect x="448" y="502" width="38" height="58" rx="19" ry="19"/>
+      <rect x="200" y="582" width="38" height="54" rx="4"/>
+      <rect x="262" y="582" width="38" height="54" rx="4"/>
+      <rect x="324" y="582" width="38" height="54" rx="4"/>
+      <rect x="386" y="582" width="38" height="54" rx="4"/>
+      <rect x="448" y="582" width="38" height="54" rx="4"/>
+    </g>
+    <!-- Warm interior light accents -->
+    <g fill="#f7ce74" opacity="0.45">
+      <rect x="204" y="506" width="30" height="50" rx="15"/>
+      <rect x="390" y="586" width="30" height="46" rx="2"/>
+    </g>
+  </g>
+
+  <!-- Right Wing -->
+  <g>
+    <rect x="1060" y="478" width="370" height="172" fill="url(#facadeSide)"/>
+    <rect x="1050" y="466" width="390" height="14" fill="#c9a24a"/>
+    <polygon points="1040,466 1245,408 1450,466" fill="url(#roofGrad)"/>
+    <g fill="#162b4d">
+      <rect x="1114" y="502" width="38" height="58" rx="19" ry="19"/>
+      <rect x="1176" y="502" width="38" height="58" rx="19" ry="19"/>
+      <rect x="1238" y="502" width="38" height="58" rx="19" ry="19"/>
+      <rect x="1300" y="502" width="38" height="58" rx="19" ry="19"/>
+      <rect x="1362" y="502" width="38" height="58" rx="19" ry="19"/>
+      <rect x="1114" y="582" width="38" height="54" rx="4"/>
+      <rect x="1176" y="582" width="38" height="54" rx="4"/>
+      <rect x="1238" y="582" width="38" height="54" rx="4"/>
+      <rect x="1300" y="582" width="38" height="54" rx="4"/>
+      <rect x="1362" y="582" width="38" height="54" rx="4"/>
+    </g>
+    <g fill="#f7ce74" opacity="0.45">
+      <rect x="1180" y="506" width="30" height="50" rx="15"/>
+      <rect x="1304" y="586" width="30" height="46" rx="2"/>
+    </g>
+  </g>
+
+  <!-- Central Academic Block -->
+  <g>
+    <rect x="520" y="395" width="560" height="255" fill="url(#facadeMain)"/>
+    <!-- Brick/stone band -->
+    <rect x="520" y="520" width="560" height="10" fill="#cbbba0"/>
+    <rect x="510" y="384" width="580" height="14" fill="#c9a24a"/>
+    <polygon points="496,384 800,275 1104,384" fill="url(#roofGrad)"/>
+    <!-- Pediment detail -->
+    <polygon points="560,380 800,295 1040,380" fill="#1e365e" stroke="#c9a24a" stroke-width="3"/>
+
+    <!-- Clock Tower -->
+    <rect x="748" y="182" width="104" height="202" fill="#f5ede0"/>
+    <rect x="742" y="176" width="116" height="10" fill="#c9a24a"/>
+    <polygon points="738,176 800,98 862,176" fill="#c9a24a"/>
+    <rect x="798" y="72" width="4" height="28" fill="#c9a24a"/>
+    <circle cx="800" cy="236" r="28" fill="#fff9ea" stroke="#c9a24a" stroke-width="5"/>
+    <line x1="800" y1="236" x2="800" y2="218" stroke="#14284b" stroke-width="3" stroke-linecap="round"/>
+    <line x1="800" y1="236" x2="813" y2="242" stroke="#14284b" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Columns -->
+    <g fill="#ebe2d2">
+      <rect x="698" y="398" width="18" height="252"/>
+      <rect x="734" y="398" width="18" height="252"/>
+      <rect x="848" y="398" width="18" height="252"/>
+      <rect x="884" y="398" width="18" height="252"/>
+    </g>
+
+    <!-- Arched windows -->
+    <g fill="#162b4d">
+      <rect x="556" y="425" width="46" height="72" rx="23" ry="23"/>
+      <rect x="626" y="425" width="46" height="72" rx="23" ry="23"/>
+      <rect x="928" y="425" width="46" height="72" rx="23" ry="23"/>
+      <rect x="998" y="425" width="46" height="72" rx="23" ry="23"/>
+      <rect x="556" y="548" width="46" height="76" rx="4"/>
+      <rect x="626" y="548" width="46" height="76" rx="4"/>
+      <rect x="928" y="548" width="46" height="76" rx="4"/>
+      <rect x="998" y="548" width="46" height="76" rx="4"/>
+      <path d="M764 650 v-86 a36 36 0 0 1 72 0 v86z"/>
+    </g>
+    <g fill="#f7ce74" opacity="0.65">
+      <rect x="562" y="431" width="34" height="60" rx="17"/>
+      <rect x="934" y="431" width="34" height="60" rx="17"/>
+      <path d="M772 650 v-80 a28 28 0 0 1 56 0 v80z" opacity="0.5"/>
+    </g>
+    <!-- Steps -->
+    <rect x="730" y="650" width="140" height="10" fill="#dcd2bf"/>
+    <rect x="716" y="660" width="168" height="10" fill="#c7bc9f"/>
+  </g>
+
+  <!-- Grand central walkway -->
+  <polygon points="710,900 890,900 835,670 765,670" fill="url(#walkway)"/>
+  <line x1="800" y1="670" x2="800" y2="900" stroke="#c3b69d" stroke-width="2" stroke-dasharray="10 10"/>
+
+  <!-- Lamp posts -->
+  <g>
+    <rect x="722" y="700" width="4" height="65" fill="#14284b"/><circle cx="724" cy="696" r="7" fill="#ffe194"/>
+    <rect x="874" y="700" width="4" height="65" fill="#14284b"/><circle cx="876" cy="696" r="7" fill="#ffe194"/>
+    <rect x="688" y="775" width="5" height="82" fill="#14284b"/><circle cx="690" cy="770" r="9" fill="#ffe194"/>
+    <rect x="907" y="775" width="5" height="82" fill="#14284b"/><circle cx="909" cy="770" r="9" fill="#ffe194"/>
+  </g>
+
+  <!-- Trees (layered foliage) -->
+  <g>
+    <rect x="112" y="610" width="18" height="90" fill="#3a2a1d"/>
+    <circle cx="121" cy="560" r="68" fill="#1a3b2c"/>
+    <circle cx="88" cy="580" r="46" fill="#234d39"/>
+    <circle cx="152" cy="582" r="44" fill="#285841"/>
+
+    <rect x="492" y="620" width="14" height="60" fill="#3a2a1d"/>
+    <circle cx="499" cy="582" r="46" fill="#1a3b2c"/>
+    <circle cx="476" cy="596" r="32" fill="#25513c"/>
+
+    <rect x="1094" y="620" width="14" height="60" fill="#3a2a1d"/>
+    <circle cx="1101" cy="582" r="46" fill="#1a3b2c"/>
+    <circle cx="1124" cy="596" r="32" fill="#25513c"/>
+
+    <rect x="1470" y="610" width="18" height="90" fill="#3a2a1d"/>
+    <circle cx="1479" cy="560" r="68" fill="#1a3b2c"/>
+    <circle cx="1446" cy="582" r="44" fill="#285841"/>
+    <circle cx="1512" cy="580" r="46" fill="#234d39"/>
+  </g>
+</svg>

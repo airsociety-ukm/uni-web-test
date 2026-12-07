@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University of Kamalia (UKM) | Official Demo Website</title>
+  <meta name="description" content="Demonstration website for the University of Kamalia (UKM). Fictional academic content prepared for AI chatbot widget integration testing.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/ukm-favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ukm-site">
+    <a class="ukm-skip-link" href="#main">Skip to main content</a>
+
+    <!-- Top information bar -->
+    <div class="ukm-topbar">
+      <div class="ukm-container ukm-topbar__inner">
+        <span class="ukm-topbar__name">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          University of Kamalia
+        </span>
+        <ul class="ukm-topbar__links">
+          <li><a href="#portal-demo" data-demo="Student Portal" data-demo-desc="The UKM Student Portal is a fictional demonstration link. No authentication or student records backend is connected.">Student Portal</a></li>
+          <li><a href="#portal-demo" data-demo="Faculty Portal" data-demo-desc="The UKM Faculty Portal is a fictional demonstration link. No faculty login or backend service is connected.">Faculty Portal</a></li>
+          <li>
+            <a href="mailto:info@demo-ukm.example" class="ukm-topbar__email">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              info@demo-ukm.example
+            </a>
+          </li>
+          <li>
+            <button type="button" class="ukm-icon-btn" id="search-toggle" aria-label="Open site search" aria-expanded="false" aria-controls="search-panel">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            </button>
+          </li>
+        </ul>
+      </div>
+      <div class="ukm-search-panel" id="search-panel" hidden>
+        <form class="ukm-container ukm-search-panel__form" id="search-form" role="search">
+          <label for="search-input" class="ukm-visually-hidden">Search the University of Kamalia demo website</label>
+          <input type="search" id="search-input" placeholder="Search programs, departments, admissions, news…" autocomplete="off">
+          <button type="submit" class="ukm-btn ukm-btn--gold">Search</button>
+          <button type="button" class="ukm-btn ukm-btn--outline-light ukm-search-close" id="search-close" aria-label="Close search">Close</button>
+        </form>
+        <div class="ukm-container">
+          <p class="ukm-search-panel__status" id="search-status" aria-live="polite"></p>
+          <ul class="ukm-search-panel__results" id="search-results"></ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main navigation -->
+    <header class="ukm-header" id="top">
+      <nav class="ukm-container ukm-navbar" aria-label="Main navigation">
+        <a href="#top" class="ukm-brand" aria-label="University of Kamalia home">
+          <span class="ukm-brand__mark" aria-hidden="true">UKM</span>
+          <span class="ukm-brand__text">
+            <strong>University of Kamalia</strong>
+            <small>Kamalia, Punjab &middot; Demo Site</small>
+          </span>
+        </a>
+        <button class="ukm-nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="ukm-nav-menu" id="nav-menu">
+          <li><a href="#top" class="ukm-nav-link is-active">Home</a></li>
+          <li><a href="#about" class="ukm-nav-link">About Us</a></li>
+          <li><a href="#academics" class="ukm-nav-link">Academics</a></li>
+          <li><a href="#admissions" class="ukm-nav-link">Admissions</a></li>
+          <li><a href="#departments" class="ukm-nav-link">Departments</a></li>
+          <li><a href="#campus-life" class="ukm-nav-link">Campus Life</a></li>
+          <li><a href="#contact" class="ukm-nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="ukm-hero" aria-labelledby="hero-title">
+        <picture class="ukm-hero__bg">
+          <img src="assets/images/campus-hero.svg" alt="Architectural illustration of the University of Kamalia campus featuring the central academic building, clock tower, and tree-lined walkways at dusk" width="1600" height="900" fetchpriority="high">
+        </picture>
+        <div class="ukm-hero__overlay"></div>
+        <div class="ukm-container ukm-hero__content">
+          <p class="ukm-eyebrow">Welcome to UKM &middot; Demonstration Portal</p>
+          <h1 id="hero-title">Building Knowledge, Inspiring Futures</h1>
+          <p class="ukm-hero__lead">Discover opportunities for academic excellence, innovation, research, and personal growth at the University of Kamalia.</p>
+          <div class="ukm-hero__actions">
+            <a href="#academics" class="ukm-btn ukm-btn--gold">Explore Programs</a>
+            <a href="#admissions" class="ukm-btn ukm-btn--outline-light">Apply for Admission</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick information -->
+      <section class="ukm-quick-info" aria-label="Quick information">
+        <div class="ukm-container ukm-quick-info__grid">
+          <a href="#academics" class="ukm-info-card">
+            <span class="ukm-info-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+            </span>
+            <h3>Academic Programs</h3>
+            <p>Undergraduate degree pathways across computing, sciences, humanities, and management.</p>
+          </a>
+          <a href="#admissions" class="ukm-info-card">
+            <span class="ukm-info-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg>
+            </span>
+            <h3>Admissions</h3>
+            <p>Review sample eligibility criteria, application steps, and placeholder schedules.</p>
+          </a>
+          <a href="#research" class="ukm-info-card">
+            <span class="ukm-info-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4.5 18.5A2 2 0 0 0 6.2 21h11.6a2 2 0 0 0 1.7-2.5L14 9V3"/><path d="M7 15h10"/></svg>
+            </span>
+            <h3>Research &amp; Innovation</h3>
+            <p>Applied laboratories and interdisciplinary projects supporting faculty and students.</p>
+          </a>
+          <a href="#campus-life" class="ukm-info-card">
+            <span class="ukm-info-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0"/><path d="M16 3.1a4 4 0 0 1 0 7.8M22 21a7 7 0 0 0-4-6.3"/></svg>
+            </span>
+            <h3>Student Affairs</h3>
+            <p>Campus societies, athletics, guidance services, and co-curricular life.</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- About University -->
+      <section class="ukm-section ukm-about" id="about" aria-labelledby="about-title">
+        <div class="ukm-container ukm-split">
+          <div class="ukm-split__media">
+            <img src="assets/images/campus-about.svg" alt="Illustration of the University of Kamalia Central Library with classical columns, grand steps, and landscaped green lawn" width="800" height="560" loading="lazy">
+          </div>
+          <div class="ukm-split__text">
+            <p class="ukm-eyebrow">About Us</p>
+            <h2 id="about-title">Welcome to University of Kamalia</h2>
+            <p>The University of Kamalia is dedicated to quality higher education, applied research, technological innovation, and the well-rounded development of every student. By combining rigorous academic instruction with practical inquiry, the institution aims to prepare thoughtful graduates ready to contribute meaningfully to industry, scholarship, and society.</p>
+            <p class="ukm-demo-callout"><strong>Demonstration Notice:</strong> This website is a fictional frontend prototype created solely to evaluate an AI chatbot widget integration. Institutional details, programs, and notices are placeholders.</p>
+            <div class="ukm-pillars">
+              <div class="ukm-pillar">
+                <strong>Quality Education</strong>
+                <span>Structured curricula and mentored learning</span>
+              </div>
+              <div class="ukm-pillar">
+                <strong>Applied Research</strong>
+                <span>Regional relevance and modern inquiry</span>
+              </div>
+              <div class="ukm-pillar">
+                <strong>Student Growth</strong>
+                <span>Leadership, ethics, and campus engagement</span>
+              </div>
+            </div>
+            <button type="button" class="ukm-btn ukm-btn--primary" id="learn-more" aria-expanded="false" aria-controls="about-more">Learn More</button>
+            <div class="ukm-about-more" id="about-more" hidden>
+              <h4>Vision &amp; Mission (Demonstration Content)</h4>
+              <p><strong>Vision:</strong> To foster an inclusive, learner-centred academic community in Kamalia recognized for intellectual integrity, digital readiness, and community service.</p>
+              <p><strong>Mission:</strong> To deliver accessible undergraduate education across computing, sciences, humanities, and management while encouraging curiosity, critical thinking, and civic responsibility.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Academic Programs -->
+      <section class="ukm-section ukm-section--alt" id="academics" aria-labelledby="academics-title">
+        <div class="ukm-container">
+          <header class="ukm-section-head">
+            <p class="ukm-eyebrow">Academics</p>
+            <h2 id="academics-title">Academic Programs</h2>
+            <p class="ukm-note">Demonstration entries only. These are not verified official program offerings.</p>
+          </header>
+          <div class="ukm-card-grid">
+            <article class="ukm-card">
+              <span class="ukm-card__badge">Computing</span>
+              <h3>BS Computer Science</h3>
+              <p>Foundations in algorithms, operating systems, artificial intelligence, and modern software architecture.</p>
+              <button type="button" class="ukm-btn ukm-btn--text" data-program="BS Computer Science">View Program &rarr;</button>
+            </article>
+            <article class="ukm-card">
+              <span class="ukm-card__badge">Computing</span>
+              <h3>BS Information Technology</h3>
+              <p>Enterprise networking, cloud infrastructure, cybersecurity, and practical IT service operations.</p>
+              <button type="button" class="ukm-btn ukm-btn--text" data-program="BS Information Technology">View Program &rarr;</button>
+            </article>
+            <article class="ukm-card">
+              <span class="ukm-card__badge">Computing</span>
+              <h3>BS Software Engineering</h3>
+              <p>Systematic software design, quality assurance, DevOps practices, and large-scale lifecycle engineering.</p>
+              <button type="button" class="ukm-btn ukm-btn--text" data-program="BS Software Engineering">View Program &rarr;</button>
+            </article>
+            <article class="ukm-card">
+              <span class="ukm-card__badge">Sciences</span>
+              <h3>BS Mathematics</h3>
+              <p>Pure and applied mathematics, statistical analysis, and quantitative modelling for research and industry.</p>
+              <button type="button" class="ukm-btn ukm-btn--text" data-program="BS Mathematics">View Program &rarr;</button>
+            </article>
+            <article class="ukm-card">
+              <span class="ukm-card__badge">Humanities</span>
+              <h3>BS English</h3>
+              <p>English literature, theoretical and applied linguistics, academic writing, and critical communication.</p>
+              <button type="button" class="ukm-btn ukm-btn--text" data-program="BS English">View Program &rarr;</button>
+            </article>
+            <article class="ukm-card">
+              <span class="ukm-card__badge">Management</span>
+              <h3>BS Business Administration</h3>
+              <p>Corporate finance, marketing strategy, operations management, and entrepreneurship for future leaders.</p>
+              <button type="button" class="ukm-btn ukm-btn--text" data-program="BS Business Administration">View Program &rarr;</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Departments -->
+      <section class="ukm-section" id="departments" aria-labelledby="departments-title">
+        <div class="ukm-container">
+          <header class="ukm-section-head">
+            <p class="ukm-eyebrow">Academic Units</p>
+            <h2 id="departments-title">Departments</h2>
+            <p class="ukm-note">Select a department below to view its demonstration overview and associated programs.</p>
+          </header>
+          <div class="ukm-dept-layout">
+            <ul class="ukm-dept-list" role="list">
+              <li>
+                <button type="button" class="ukm-dept" data-dept="Department of Computer Science" aria-pressed="true">
+                  <span class="ukm-dept__title">Department of Computer Science</span>
+                  <span class="ukm-dept__meta">Computing &amp; Software</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="ukm-dept" data-dept="Department of Information Technology" aria-pressed="false">
+                  <span class="ukm-dept__title">Department of Information Technology</span>
+                  <span class="ukm-dept__meta">Networks &amp; Systems</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="ukm-dept" data-dept="Department of Mathematics" aria-pressed="false">
+                  <span class="ukm-dept__title">Department of Mathematics</span>
+                  <span class="ukm-dept__meta">Pure &amp; Applied Sciences</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="ukm-dept" data-dept="Department of English" aria-pressed="false">
+                  <span class="ukm-dept__title">Department of English</span>
+                  <span class="ukm-dept__meta">Literature &amp; Linguistics</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="ukm-dept" data-dept="Department of Management Sciences" aria-pressed="false">
+                  <span class="ukm-dept__title">Department of Management Sciences</span>
+                  <span class="ukm-dept__meta">Business &amp; Leadership</span>
+                </button>
+              </li>
+            </ul>
+            <aside class="ukm-dept-spotlight" id="dept-spotlight" aria-live="polite">
+              <span class="ukm-tag">Department Overview (Demo)</span>
+              <h3 id="dept-name">Department of Computer Science</h3>
+              <p id="dept-desc">Focuses on foundational computing theory, algorithms, intelligent systems, and collaborative software engineering laboratories.</p>
+              <dl class="ukm-dept-facts">
+                <div><dt>Demo Facilities</dt><dd id="dept-labs">Computing &amp; AI Lab, Systems Studio (placeholder)</dd></div>
+                <div><dt>Demo Contact</dt><dd id="dept-email">cs@demo-ukm.example</dd></div>
+              </dl>
+              <button type="button" class="ukm-btn ukm-btn--text" id="dept-program-btn" data-program="BS Computer Science">Explore BS Computer Science &rarr;</button>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Admissions -->
+      <section class="ukm-section ukm-section--alt" id="admissions" aria-labelledby="admissions-title">
+        <div class="ukm-container">
+          <header class="ukm-section-head">
+            <p class="ukm-eyebrow">Admissions</p>
+            <h2 id="admissions-title">Undergraduate Admissions</h2>
+            <p class="ukm-note">Fictional demonstration information. Requirements and schedules are placeholders, and applications are currently not open.</p>
+          </header>
+          <div class="ukm-tabs" role="tablist" aria-label="Admissions information">
+            <button type="button" role="tab" id="tab-req" aria-controls="panel-admissions" aria-selected="true" class="ukm-tab is-active" data-tab="req">Admission Requirements</button>
+            <button type="button" role="tab" id="tab-proc" aria-controls="panel-admissions" aria-selected="false" class="ukm-tab" tabindex="-1" data-tab="proc">Application Process</button>
+            <button type="button" role="tab" id="tab-dates" aria-controls="panel-admissions" aria-selected="false" class="ukm-tab" tabindex="-1" data-tab="dates">Important Dates</button>
+          </div>
+          <div class="ukm-tab-panel" id="panel-admissions" role="tabpanel" aria-labelledby="tab-req">
+            <div data-panel="req">
+              <h3>Sample Eligibility Criteria (Placeholder)</h3>
+              <ul class="ukm-bullets">
+                <li>Completed Higher Secondary School Certificate (Intermediate) or equivalent qualification (demo requirement).</li>
+                <li>Minimum aggregate percentage as specified by the Admissions Office for the chosen discipline (placeholder).</li>
+                <li>Valid national identity documentation and recent passport-size photographs.</li>
+                <li>Departmental entry test or interview where applicable (demonstration criteria).</li>
+              </ul>
+            </div>
+            <div data-panel="proc" hidden>
+              <h3>Sample Application Steps (Placeholder)</h3>
+              <ol class="ukm-steps">
+                <li>Register an applicant profile on the online admissions portal (demo step).</li>
+                <li>Select your preferred undergraduate degree program and complete the academic history form.</li>
+                <li>Upload scanned copies of transcripts and identification documents.</li>
+                <li>Submit the sample processing challan and appear for the scheduled entry assessment.</li>
+                <li>Check the published merit list and complete fee verification to confirm enrolment.</li>
+              </ol>
+            </div>
+            <div data-panel="dates" hidden>
+              <h3>Sample Admission Calendar (Demonstration Only)</h3>
+              <table class="ukm-dates-table">
+                <caption class="ukm-visually-hidden">Sample admission timeline (demonstration only)</caption>
+                <thead><tr><th scope="col">Admission Milestone</th><th scope="col">Sample Schedule</th></tr></thead>
+                <tbody>
+                  <tr><td>Online application window</td><td>To be announced (Demo placeholder)</td></tr>
+                  <tr><td>Entry test / assessment</td><td>To be announced (Demo placeholder)</td></tr>
+                  <tr><td>First merit list display</td><td>To be announced (Demo placeholder)</td></tr>
+                  <tr><td>Commencement of classes</td><td>To be announced (Demo placeholder)</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="ukm-cta-row">
+            <button type="button" class="ukm-btn ukm-btn--primary" id="apply-btn">Apply for Admission</button>
+            <p id="apply-msg" class="ukm-apply-msg" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- News & Announcements -->
+      <section class="ukm-section" id="news" aria-labelledby="news-title">
+        <div class="ukm-container">
+          <header class="ukm-section-head">
+            <p class="ukm-eyebrow">News &amp; Announcements</p>
+            <h2 id="news-title">Latest Campus Updates</h2>
+            <p class="ukm-note">Demonstration content only. All notices below are fictional placeholders.</p>
+          </header>
+          <div class="ukm-card-grid ukm-card-grid--four">
+            <article class="ukm-news-card">
+              <span class="ukm-tag">Admissions Information</span>
+              <h3>Sample: Undergraduate Prospectus Preview</h3>
+              <p>Placeholder announcement outlining where prospective applicants can review sample degree outlines and criteria.</p>
+              <div class="ukm-news-card__footer">
+                <time datetime="2026-01-15">Demo Notice &middot; Sample Entry</time>
+                <button type="button" class="ukm-btn ukm-btn--text" data-news="prospectus">Read Notice</button>
+              </div>
+            </article>
+            <article class="ukm-news-card">
+              <span class="ukm-tag">University Events</span>
+              <h3>Sample: Annual Student Innovation Showcase</h3>
+              <p>Fictional event notice highlighting interdisciplinary student projects across computing and sciences.</p>
+              <div class="ukm-news-card__footer">
+                <time datetime="2026-02-10">Demo Notice &middot; Sample Entry</time>
+                <button type="button" class="ukm-btn ukm-btn--text" data-news="showcase">Read Notice</button>
+              </div>
+            </article>
+            <article class="ukm-news-card">
+              <span class="ukm-tag">Examination Notifications</span>
+              <h3>Sample: Mid-Term Examination Guidelines</h3>
+              <p>Placeholder notification detailing sample seating, admit-card, and timetable instructions.</p>
+              <div class="ukm-news-card__footer">
+                <time datetime="2026-03-02">Demo Notice &middot; Sample Entry</time>
+                <button type="button" class="ukm-btn ukm-btn--text" data-news="exams">Read Notice</button>
+              </div>
+            </article>
+            <article class="ukm-news-card">
+              <span class="ukm-tag">Academic Calendar Updates</span>
+              <h3>Sample: Term Schedule Overview</h3>
+              <p>Fictional update summarizing registration weeks, reading breaks, and seminar dates.</p>
+              <div class="ukm-news-card__footer">
+                <time datetime="2026-04-08">Demo Notice &middot; Sample Entry</time>
+                <button type="button" class="ukm-btn ukm-btn--text" data-news="calendar">Read Notice</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Campus Life -->
+      <section class="ukm-section ukm-section--alt" id="campus-life" aria-labelledby="campus-title">
+        <div class="ukm-container">
+          <header class="ukm-section-head">
+            <p class="ukm-eyebrow">Campus Life</p>
+            <h2 id="campus-title">Life at University of Kamalia</h2>
+            <p class="ukm-note">A vibrant environment balancing athletics, student leadership, cultural traditions, and research.</p>
+          </header>
+          <div class="ukm-card-grid ukm-card-grid--four">
+            <article class="ukm-life-card">
+              <span class="ukm-life-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+              </span>
+              <h3>Sports</h3>
+              <p>Cricket, football, hockey, athletics, and indoor badminton with inter-departmental leagues.</p>
+            </article>
+            <article class="ukm-life-card">
+              <span class="ukm-life-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </span>
+              <h3>Student Societies</h3>
+              <p>Computing, debating, robotics, literary, and community volunteer clubs open to all students.</p>
+            </article>
+            <article class="ukm-life-card">
+              <span class="ukm-life-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              </span>
+              <h3>Events</h3>
+              <p>Academic seminars, orientation weeks, cultural festivals, and annual convocation ceremonies.</p>
+            </article>
+            <article class="ukm-life-card" id="research">
+              <span class="ukm-life-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18h8"/><path d="M3 22h18"/><path d="M14 22a7 7 0 1 0 0-14h-1"/><path d="M9 14h2"/><path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"/><path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/></svg>
+              </span>
+              <h3>Research Activities</h3>
+              <p>Undergraduate capstone projects, faculty research groups, and dedicated computing and science labs.</p>
+            </article>
+          </div>
+          <figure class="ukm-research-figure">
+            <img src="assets/images/research-lab.svg" alt="Illustration of a modern university research laboratory with computing workstations and analytical instruments" width="800" height="500" loading="lazy">
+            <figcaption>Interdisciplinary research laboratories supporting student capstones and faculty innovation (demo visual).</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="ukm-section" id="contact" aria-labelledby="contact-title">
+        <div class="ukm-container ukm-contact-grid">
+          <div>
+            <p class="ukm-eyebrow">Contact</p>
+            <h2 id="contact-title">Get in Touch</h2>
+            <p class="ukm-contact-lead">Have questions about this demonstration website? Use the placeholder contact details or test the frontend inquiry form below.</p>
+            <address class="ukm-contact-info">
+              <div class="ukm-contact-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <div>
+                  <strong>University of Kamalia</strong>
+                  <span>Kamalia, Punjab, Pakistan</span>
+                </div>
+              </div>
+              <div class="ukm-contact-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <div>
+                  <strong>Email <span class="ukm-demo-tag">demo</span></strong>
+                  <a href="mailto:info@demo-ukm.example">info@demo-ukm.example</a>
+                </div>
+              </div>
+              <div class="ukm-contact-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <div>
+                  <strong>Phone <span class="ukm-demo-tag">demo</span></strong>
+                  <a href="tel:+920000000000">+92 00 0000000</a>
+                </div>
+              </div>
+            </address>
+          </div>
+          <form class="ukm-contact-form" id="contact-form" novalidate>
+            <div class="ukm-field">
+              <label for="cf-name">Full Name</label>
+              <input type="text" id="cf-name" name="name" autocomplete="name" placeholder="e.g., Ayesha Khan" required>
+              <p class="ukm-field-error" id="cf-name-err"></p>
+            </div>
+            <div class="ukm-field">
+              <label for="cf-email">Email Address</label>
+              <input type="email" id="cf-email" name="email" autocomplete="email" placeholder="name@example.com" required>
+              <p class="ukm-field-error" id="cf-email-err"></p>
+            </div>
+            <div class="ukm-field">
+              <label for="cf-subject">Subject</label>
+              <select id="cf-subject" name="subject">
+                <option value="">Choose a topic</option>
+                <option>Admissions</option>
+                <option>Academic Programs</option>
+                <option>Student Affairs</option>
+                <option>General Inquiry</option>
+              </select>
+            </div>
+            <div class="ukm-field">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="4" placeholder="Write your demonstration message here…" required></textarea>
+              <p class="ukm-field-error" id="cf-message-err"></p>
+            </div>
+            <button type="submit" class="ukm-btn ukm-btn--primary">Send Message</button>
+            <p class="ukm-form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="ukm-footer">
+      <div class="ukm-container ukm-footer__grid">
+        <div>
+          <a href="#top" class="ukm-brand ukm-brand--light">
+            <span class="ukm-brand__mark" aria-hidden="true">UKM</span>
+            <span class="ukm-brand__text">
+              <strong>University of Kamalia</strong>
+              <small>Kamalia, Punjab</small>
+            </span>
+          </a>
+          <p class="ukm-footer__about">A fictional demonstration website built to test an independently hosted AI chatbot widget. Not an official institution website.</p>
+          <ul class="ukm-social" aria-label="Social media placeholders">
+            <li>
+              <a href="#social-demo" aria-label="Facebook (placeholder)" data-demo="Facebook" data-demo-desc="Placeholder social media link for demonstration purposes.">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#social-demo" aria-label="X / Twitter (placeholder)" data-demo="X / Twitter" data-demo-desc="Placeholder social media link for demonstration purposes.">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#social-demo" aria-label="LinkedIn (placeholder)" data-demo="LinkedIn" data-demo-desc="Placeholder social media link for demonstration purposes.">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#social-demo" aria-label="YouTube (placeholder)" data-demo="YouTube" data-demo-desc="Placeholder social media link for demonstration purposes.">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3v6Z"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <nav aria-label="Quick links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#admissions">Admissions</a></li>
+            <li><a href="#news">News &amp; Announcements</a></li>
+            <li><a href="#campus-life">Campus Life</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Academic links">
+          <h4>Academic Links</h4>
+          <ul>
+            <li><a href="#academics">Academic Programs</a></li>
+            <li><a href="#departments">Departments</a></li>
+            <li><a href="#calendar-demo" data-demo="Academic Calendar" data-demo-desc="The Academic Calendar is a demonstration placeholder. Sample term updates appear in the News section.">Academic Calendar</a></li>
+            <li><a href="#library-demo" data-demo="Central Library" data-demo-desc="The Central Library catalog link is a demonstration placeholder with no connected backend.">Central Library</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h4>Contact Information</h4>
+          <ul>
+            <li>University of Kamalia</li>
+            <li>Kamalia, Punjab, Pakistan</li>
+            <li><a href="mailto:info@demo-ukm.example">info@demo-ukm.example</a> (demo)</li>
+            <li><a href="tel:+920000000000">+92 00 0000000</a> (demo)</li>
+            <li><a href="#contact">Contact Form</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ukm-footer__bottom">
+        <div class="ukm-container">
+          <p>&copy; <span id="year">2026</span> University of Kamalia. Demonstration website &mdash; all content is fictional and intended for widget testing.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Accessible detail modal (centered, keeps bottom-right corner free) -->
+    <div class="ukm-modal" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+      <div class="ukm-modal__backdrop" data-modal-close></div>
+      <div class="ukm-modal__dialog" tabindex="-1">
+        <div class="ukm-modal__header">
+          <div>
+            <span class="ukm-tag" id="modal-tag">Demo Entry</span>
+            <h3 id="modal-title">Details</h3>
+          </div>
+          <button type="button" class="ukm-modal__close" id="modal-close" aria-label="Close modal">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </div>
+        <div class="ukm-modal__body" id="modal-body"></div>
+        <div class="ukm-modal__footer" id="modal-footer"></div>
+      </div>
+    </div>
+
+    <!-- Transient toast positioned bottom-left so bottom-right remains completely clear for chatbot widget -->
+    <div class="ukm-toast" id="toast" role="status" aria-live="polite" hidden></div>
+  </div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

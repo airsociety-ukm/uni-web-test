@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Illustration of a modern university research and computing laboratory with dual-screen workstations, analytical instruments, and glass partitions">
+  <defs>
+    <linearGradient id="labWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e9eff7"/>
+      <stop offset="100%" stop-color="#d5e0ee"/>
+    </linearGradient>
+    <linearGradient id="labFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c3cedd"/>
+      <stop offset="100%" stop-color="#aebbd0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#labWall)"/>
+  <!-- Glass partition in background -->
+  <rect x="60" y="55" width="680" height="230" rx="6" fill="#f7fafe" stroke="#b3c3d9" stroke-width="3"/>
+  <line x1="286" y1="55" x2="286" y2="285" stroke="#b3c3d9" stroke-width="3"/>
+  <line x1="514" y1="55" x2="514" y2="285" stroke="#b3c3d9" stroke-width="3"/>
+  <!-- Overhead light bars -->
+  <rect x="120" y="24" width="180" height="8" rx="4" fill="#ffffff" opacity="0.9"/>
+  <rect x="500" y="24" width="180" height="8" rx="4" fill="#ffffff" opacity="0.9"/>
+
+  <!-- Floor -->
+  <rect y="368" width="800" height="132" fill="url(#labFloor)"/>
+
+  <!-- Lab bench -->
+  <rect x="70" y="276" width="660" height="20" rx="4" fill="#14284b"/>
+  <rect x="96" y="296" width="18" height="110" fill="#223b66"/>
+  <rect x="391" y="296" width="18" height="110" fill="#223b66"/>
+  <rect x="686" y="296" width="18" height="110" fill="#223b66"/>
+
+  <!-- Left Workstation: Dual Monitors -->
+  <rect x="130" y="160" width="136" height="92" rx="6" fill="#14284b"/>
+  <rect x="138" y="168" width="120" height="72" rx="3" fill="#2a578a"/>
+  <!-- Chart graphics on screen -->
+  <polyline points="148,224 172,204 196,212 222,184 248,192" fill="none" stroke="#8fd3ff" stroke-width="3" stroke-linecap="round"/>
+  <rect x="190" y="252" width="16" height="24" fill="#4b6085"/>
+  <rect x="168" y="272" width="60" height="4" fill="#4b6085"/>
+
+  <!-- Center Instrument: Microscope / Optics unit -->
+  <rect x="355" y="250" width="90" height="26" rx="4" fill="#f7f4ec" stroke="#b3c3d9" stroke-width="2"/>
+  <path d="M396 250 L396 168 L424 142" stroke="#c9a24a" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <rect x="378" y="216" width="38" height="8" rx="2" fill="#14284b"/>
+  <circle cx="426" cy="140" r="10" fill="#14284b"/>
+
+  <!-- Right Workstation: Analytics Monitor -->
+  <rect x="520" y="150" width="160" height="102" rx="6" fill="#14284b"/>
+  <rect x="528" y="158" width="144" height="82" rx="3" fill="#1d3b66"/>
+  <rect x="544" y="206" width="18" height="26" fill="#c9a24a"/>
+  <rect x="572" y="186" width="18" height="46" fill="#8fd3ff"/>
+  <rect x="600" y="172" width="18" height="60" fill="#c9a24a"/>
+  <rect x="628" y="194" width="18" height="38" fill="#8fd3ff"/>
+  <rect x="592" y="252" width="16" height="24" fill="#4b6085"/>
+  <rect x="570" y="272" width="60" height="4" fill="#4b6085"/>
+</svg>

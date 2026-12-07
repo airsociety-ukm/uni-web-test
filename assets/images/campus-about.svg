@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Illustration of the University of Kamalia Central Library with classical columns, grand entrance steps, landscaped lawn, and walkways">
+  <defs>
+    <linearGradient id="daySky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d7e4f5"/>
+      <stop offset="100%" stop-color="#f2f6fb"/>
+    </linearGradient>
+    <linearGradient id="libFacade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbf8f1"/>
+      <stop offset="100%" stop-color="#e9e0ce"/>
+    </linearGradient>
+    <linearGradient id="libLawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#76a377"/>
+      <stop offset="100%" stop-color="#4e7c54"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#daySky)"/>
+  <!-- Soft clouds -->
+  <g fill="#ffffff" opacity="0.7">
+    <ellipse cx="180" cy="110" rx="90" ry="22"/>
+    <ellipse cx="620" cy="95" rx="110" ry="24"/>
+  </g>
+  <!-- Lawn and courtyard path -->
+  <rect y="425" width="800" height="135" fill="url(#libLawn)"/>
+  <polygon points="340,560 460,560 436,445 364,445" fill="#d9cfba"/>
+
+  <!-- Library main structure -->
+  <rect x="115" y="230" width="570" height="205" fill="url(#libFacade)"/>
+  <!-- Side windows -->
+  <g fill="#223e6b" opacity="0.88">
+    <rect x="135" y="265" width="30" height="62" rx="15"/>
+    <rect x="135" y="346" width="30" height="62" rx="3"/>
+    <rect x="635" y="265" width="30" height="62" rx="15"/>
+    <rect x="635" y="346" width="30" height="62" rx="3"/>
+  </g>
+  <!-- Entablature & pediment -->
+  <rect x="95" y="206" width="610" height="24" fill="#c9a24a"/>
+  <polygon points="88,206 400,112 712,206" fill="#14284b"/>
+  <polygon points="145,200 400,126 655,200" fill="#1d3866" stroke="#c9a24a" stroke-width="2"/>
+  <circle cx="400" cy="166" r="16" fill="#f6ebd2" stroke="#c9a24a" stroke-width="3"/>
+
+  <!-- Classical columns -->
+  <g fill="#efe8d8">
+    <rect x="190" y="230" width="26" height="198"/>
+    <rect x="258" y="230" width="26" height="198"/>
+    <rect x="326" y="230" width="26" height="198"/>
+    <rect x="448" y="230" width="26" height="198"/>
+    <rect x="516" y="230" width="26" height="198"/>
+    <rect x="584" y="230" width="26" height="198"/>
+  </g>
+  <g fill="#d5cab4">
+    <rect x="186" y="230" width="34" height="10"/>
+    <rect x="254" y="230" width="34" height="10"/>
+    <rect x="322" y="230" width="34" height="10"/>
+    <rect x="444" y="230" width="34" height="10"/>
+    <rect x="512" y="230" width="34" height="10"/>
+    <rect x="580" y="230" width="34" height="10"/>
+  </g>
+
+  <!-- Central glass entrance -->
+  <path d="M366 428 v-92 a34 34 0 0 1 68 0 v92z" fill="#1a345c"/>
+  <path d="M374 428 v-86 a26 26 0 0 1 52 0 v86z" fill="#82a8d4" opacity="0.65"/>
+  <line x1="400" y1="316" x2="400" y2="428" stroke="#14284b" stroke-width="3"/>
+
+  <!-- Steps -->
+  <rect x="108" y="428" width="584" height="12" fill="#ddd4c2"/>
+  <rect x="96" y="440" width="608" height="12" fill="#c7bc9f"/>
+
+  <!-- Flanking trees -->
+  <rect x="54" y="410" width="12" height="65" fill="#473423"/>
+  <circle cx="60" cy="370" r="46" fill="#2c593a"/>
+  <circle cx="42" cy="382" r="30" fill="#3a7149"/>
+
+  <rect x="734" y="410" width="12" height="65" fill="#473423"/>
+  <circle cx="740" cy="370" r="46" fill="#2c593a"/>
+  <circle cx="758" cy="382" r="30" fill="#3a7149"/>
+</svg>
